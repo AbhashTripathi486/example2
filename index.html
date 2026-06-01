@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew Haven — Premium Artisanal Coffee</title>
+  <meta name="description" content="Discover the art of exceptional coffee at Brew Haven. Premium, single-origin beans crafted with passion. Rich. Smooth. Perfect." />
+  <link rel="stylesheet" href="index.css" />
+  <!-- Favicon (inline SVG as data URI) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+</head>
+<body>
+
+  <!-- ================================================
+       NAVIGATION
+       ================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-brand">
+        <!-- Coffee Bean SVG Logo -->
+        <svg class="nav-logo" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="18" cy="18" rx="14" ry="17" fill="#9C6A48" opacity="0.9"/>
+          <path d="M18 4C16 10 16 26 18 32" stroke="#120E0B" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M12 8C14 14 14 22 12 28" stroke="#120E0B" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
+          <path d="M24 8C22 14 22 22 24 28" stroke="#120E0B" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
+        </svg>
+        <span class="nav-brand-name">Brew <span>Haven</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#popular">Menu</a></li>
+        <li><a href="#trust">Services</a></li>
+        <li><a href="#footer">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="nav-icon-btn" aria-label="Search" id="searchBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <button class="nav-icon-btn nav-cart" aria-label="Cart" id="cartBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-badge">2</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================================================
+       SECTION 1: HERO
+       ================================================ -->
+  <section class="hero section" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="tagline">— Crafted with Passion —</span>
+        <h1>
+          <em class="serif-italic">Rich. Smooth. Perfect.</em><br />
+          Experience <em class="serif-italic">a Coffee</em><br />
+          Like Never Before
+        </h1>
+        <p class="hero-description">
+          Indulge in the finest single-origin beans, expertly roasted and brewed to perfection. Every cup at Brew Haven tells a story of dedication and artisanal craftsmanship.
+        </p>
+        <div class="hero-buttons">
+          <a href="#popular" class="btn btn-primary">
+            Order Now <span class="btn-icon">→</span>
+          </a>
+          <a href="#about" class="btn btn-secondary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Watch Our Story
+          </a>
+        </div>
+        <div class="hero-features">
+          <div class="hero-feature">
+            <div class="hero-feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </div>
+            <div class="hero-feature-text">
+              <strong>100% Organic</strong>
+              Sustainably sourced
+            </div>
+          </div>
+          <div class="hero-feature">
+            <div class="hero-feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <div class="hero-feature-text">
+              <strong>50K+ Served</strong>
+              Happy customers
+            </div>
+          </div>
+          <div class="hero-feature">
+            <div class="hero-feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div class="hero-feature-text">
+              <strong>Award Winning</strong>
+              Best coffee 2024
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image animate-on-scroll">
+        <img src="images/hero-latte.png" alt="Artisan latte with detailed feather latte art in a dark ceramic cup on a wooden coaster, surrounded by coffee beans" loading="eager" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       SECTION 2: ABOUT US
+       ================================================ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-image animate-on-scroll">
+        <img src="images/about-us.png" alt="Brew Haven premium coffee bag on a rustic counter with pour-over equipment and plants" loading="lazy" />
+      </div>
+      <div class="about-content">
+        <span class="section-subtitle">— Our Story —</span>
+        <h2 class="animate-on-scroll">Crafting <em class="serif-italic">Moments</em><br />One Cup at a Time</h2>
+        <p class="about-description animate-on-scroll animate-delay-1">
+          At Brew Haven, we believe coffee is more than a drink — it's an experience. Born from a deep love for the craft, we source the world's finest beans from ethical farms in Colombia, Ethiopia, and Guatemala, then roast them in small batches to unlock extraordinary flavors.
+        </p>
+        <div class="about-features">
+          <div class="about-feature-item animate-on-scroll animate-delay-1">
+            <div class="about-feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="about-feature-info">
+              <h4>Ethically Sourced</h4>
+              <p>Direct trade with family-owned farms worldwide</p>
+            </div>
+          </div>
+          <div class="about-feature-item animate-on-scroll animate-delay-2">
+            <div class="about-feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+            </div>
+            <div class="about-feature-info">
+              <h4>Small Batch Roasted</h4>
+              <p>Every batch is roasted with care for peak flavor</p>
+            </div>
+          </div>
+          <div class="about-feature-item animate-on-scroll animate-delay-3">
+            <div class="about-feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            </div>
+            <div class="about-feature-info">
+              <h4>Expert Baristas</h4>
+              <p>Trained artisans who bring out the best in every cup</p>
+            </div>
+          </div>
+          <div class="about-feature-item animate-on-scroll animate-delay-4">
+            <div class="about-feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </div>
+            <div class="about-feature-info">
+              <h4>Made with Love</h4>
+              <p>Passion in every pour, warmth in every sip</p>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="btn btn-primary animate-on-scroll">
+          Learn More <span class="btn-icon">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       SECTION 3: POPULAR PICKS
+       ================================================ -->
+  <section class="popular section" id="popular">
+    <div class="container">
+      <div class="popular-header">
+        <span class="section-subtitle">— Top Sellers —</span>
+        <h2 class="animate-on-scroll">Our Signature <em class="serif-italic">Popular Picks</em></h2>
+      </div>
+
+      <div class="products-wrapper">
+        <button class="carousel-nav carousel-prev" id="carouselPrev" aria-label="Previous">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Product 1: Iced Caramel Latte -->
+          <div class="product-card animate-on-scroll animate-delay-1">
+            <div class="product-image-wrapper">
+              <img src="images/iced-caramel-latte.png" alt="Iced Caramel Latte with visible layers of caramel, espresso and milk" loading="lazy" />
+            </div>
+            <div class="product-rating">
+              <span class="product-stars">★★★★★</span>
+              <span class="product-rating-count">(128)</span>
+            </div>
+            <h3 class="product-name">Iced Caramel Latte</h3>
+            <p class="product-description">Silky espresso layered with rich caramel and cold milk over ice.</p>
+            <div class="product-footer">
+              <span class="product-price">$5.90</span>
+              <button class="product-cart-btn" aria-label="Add Iced Caramel Latte to cart">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 2: Cappuccino -->
+          <div class="product-card animate-on-scroll animate-delay-2">
+            <div class="product-image-wrapper">
+              <img src="images/cappuccino.png" alt="Classic cappuccino with velvety microfoam and feather latte art" loading="lazy" />
+            </div>
+            <div class="product-rating">
+              <span class="product-stars">★★★★★</span>
+              <span class="product-rating-count">(95)</span>
+            </div>
+            <h3 class="product-name">Cappuccino</h3>
+            <p class="product-description">Velvety microfoam atop a rich double shot of our house espresso.</p>
+            <div class="product-footer">
+              <span class="product-price">$4.50</span>
+              <button class="product-cart-btn" aria-label="Add Cappuccino to cart">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 3: Mocha -->
+          <div class="product-card animate-on-scroll animate-delay-3">
+            <div class="product-image-wrapper">
+              <img src="images/mocha.png" alt="Rich mocha topped with whipped cream and chocolate drizzle" loading="lazy" />
+            </div>
+            <div class="product-rating">
+              <span class="product-stars">★★★★☆</span>
+              <span class="product-rating-count">(73)</span>
+            </div>
+            <h3 class="product-name">Mocha</h3>
+            <p class="product-description">Decadent chocolate blended with espresso, crowned with whipped cream.</p>
+            <div class="product-footer">
+              <span class="product-price">$5.50</span>
+              <button class="product-cart-btn" aria-label="Add Mocha to cart">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 4: Espresso -->
+          <div class="product-card animate-on-scroll animate-delay-4">
+            <div class="product-image-wrapper">
+              <!-- Using cappuccino image as fallback since espresso generation hit quota -->
+              <img src="images/cappuccino.png" alt="Classic espresso shot with rich golden crema in a white porcelain cup" loading="lazy" />
+            </div>
+            <div class="product-rating">
+              <span class="product-stars">★★★★★</span>
+              <span class="product-rating-count">(156)</span>
+            </div>
+            <h3 class="product-name">Espresso</h3>
+            <p class="product-description">Bold, concentrated perfection — a single shot with rich golden crema.</p>
+            <div class="product-footer">
+              <span class="product-price">$3.50</span>
+              <button class="product-cart-btn" aria-label="Add Espresso to cart">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-nav carousel-next" id="carouselNext" aria-label="Next">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+
+      <div class="popular-cta">
+        <a href="#" class="btn btn-secondary animate-on-scroll">
+          View Full Menu <span class="btn-icon">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       SECTION 4: TRUST BADGES
+       ================================================ -->
+  <section class="trust section" id="trust">
+    <div class="container">
+      <div class="trust-banner animate-on-scroll">
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <div class="trust-info">
+            <h4>Free Delivery</h4>
+            <p>On orders above $25</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="trust-info">
+            <h4>Fresh & Fast</h4>
+            <p>Prepared in under 5 min</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="trust-info">
+            <h4>Secure Payment</h4>
+            <p>100% secure checkout</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </div>
+          <div class="trust-info">
+            <h4>Loyalty Rewards</h4>
+            <p>Earn points on every cup</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       SECTION 5: FOOTER
+       ================================================ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Newsletter -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Stay in the Loop</h3>
+          <p class="footer-text">Subscribe to our newsletter for exclusive offers, brewing tips, and the latest from Brew Haven.</p>
+          <form class="newsletter-form" id="newsletterForm" aria-label="Newsletter signup">
+            <input type="email" class="newsletter-input" placeholder="Enter your email" aria-label="Email address" id="newsletterEmail" required />
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </form>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Quick Links</h3>
+          <div class="footer-links">
+            <a href="#hero">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#popular">Our Menu</a>
+            <a href="#">Locations</a>
+            <a href="#">Gift Cards</a>
+            <a href="#">Careers</a>
+          </div>
+        </div>
+
+        <!-- Col 3: Customer Care -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Customer Care</h3>
+          <div class="footer-links">
+            <a href="#">Help Center</a>
+            <a href="#">Shipping Info</a>
+            <a href="#">Returns & Refunds</a>
+            <a href="#">Order Tracking</a>
+            <a href="#">FAQs</a>
+            <a href="#">Accessibility</a>
+          </div>
+        </div>
+
+        <!-- Col 4: Contact Us -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact Us</h3>
+          <div class="contact-item">
+            <span class="contact-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            </span>
+            <span class="contact-text">+1 (555) 123-4567</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
+            <span class="contact-text">hello@brewhaven.co</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span class="contact-text">42 Roastery Lane,<br />Portland, OR 97201</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2024 Brew Haven Coffee Co. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================================================
+       JAVASCRIPT
+       ================================================ -->
+  <script>
+    // ---- Navbar Scroll Effect ----
+    const navbar = document.getElementById('navbar');
+    let lastScroll = 0;
+
+    window.addEventListener('scroll', () => {
+      const currentScroll = window.scrollY;
+      if (currentScroll > 60) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+      lastScroll = currentScroll;
+    }, { passive: true });
+
+    // ---- Mobile Nav Toggle ----
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    navToggle.addEventListener('click', () => {
+      navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+      if (window.innerWidth <= 640) {
+        navLinks.style.position = 'absolute';
+        navLinks.style.top = '100%';
+        navLinks.style.left = '0';
+        navLinks.style.right = '0';
+        navLinks.style.background = 'rgba(10, 8, 7, 0.97)';
+        navLinks.style.flexDirection = 'column';
+        navLinks.style.padding = '1.5rem 2rem';
+        navLinks.style.borderBottom = '1px solid rgba(140, 94, 64, 0.15)';
+        navLinks.style.backdropFilter = 'blur(20px)';
+      }
+    });
+
+    // ---- Active Nav Link on Scroll ----
+    const sections = document.querySelectorAll('section, footer');
+    const navLinkElements = document.querySelectorAll('.nav-links a');
+
+    const observerOptions = {
+      root: null,
+      rootMargin: '-20% 0px -60% 0px',
+      threshold: 0
+    };
+
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          navLinkElements.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === `#${id}`) {
+              link.classList.add('active');
+            }
+          });
+        }
+      });
+    }, observerOptions);
+
+    sections.forEach(section => sectionObserver.observe(section));
+
+    // ---- Scroll Reveal Animations ----
+    const animateElements = document.querySelectorAll('.animate-on-scroll');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {
+      root: null,
+      rootMargin: '0px 0px -80px 0px',
+      threshold: 0.1
+    });
+
+    animateElements.forEach(el => revealObserver.observe(el));
+
+    // ---- Product Cards Add-to-Cart Micro-interaction ----
+    document.querySelectorAll('.product-cart-btn').forEach(btn => {
+      btn.addEventListener('click', function () {
+        const icon = this.querySelector('svg');
+        
+        // Brief animation feedback
+        this.style.transform = 'scale(1.2)';
+        this.style.background = 'var(--accent-primary)';
+        this.style.color = 'var(--text-on-accent)';
+        this.style.borderColor = 'var(--accent-primary)';
+
+        // Temporarily swap icon to checkmark
+        const originalHTML = icon.outerHTML;
+        this.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
+
+        setTimeout(() => {
+          this.style.transform = '';
+          this.style.background = '';
+          this.style.color = '';
+          this.style.borderColor = '';
+          this.innerHTML = originalHTML;
+        }, 1200);
+
+        // Update cart badge count
+        const badge = document.querySelector('.cart-badge');
+        badge.textContent = parseInt(badge.textContent) + 1;
+      });
+    });
+
+    // ---- Carousel Nav (visual feedback only for demo) ----
+    const carouselPrev = document.getElementById('carouselPrev');
+    const carouselNext = document.getElementById('carouselNext');
+    const productsGrid = document.getElementById('productsGrid');
+
+    carouselPrev.addEventListener('click', () => {
+      productsGrid.style.transition = 'transform 0.3s ease';
+      productsGrid.style.transform = 'translateX(10px)';
+      setTimeout(() => { productsGrid.style.transform = ''; }, 300);
+    });
+
+    carouselNext.addEventListener('click', () => {
+      productsGrid.style.transition = 'transform 0.3s ease';
+      productsGrid.style.transform = 'translateX(-10px)';
+      setTimeout(() => { productsGrid.style.transform = ''; }, 300);
+    });
+
+    // ---- Newsletter Form ----
+    const newsletterForm = document.getElementById('newsletterForm');
+    const newsletterEmail = document.getElementById('newsletterEmail');
+
+    newsletterForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const btn = newsletterForm.querySelector('.newsletter-btn');
+      const originalBtnHTML = btn.innerHTML;
+      
+      btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
+      btn.style.background = '#2D7D46';
+      btn.style.borderColor = '#2D7D46';
+      newsletterEmail.value = '';
+      newsletterEmail.placeholder = 'Subscribed! 🎉';
+      
+      setTimeout(() => {
+        btn.innerHTML = originalBtnHTML;
+        btn.style.background = '';
+        btn.style.borderColor = '';
+        newsletterEmail.placeholder = 'Enter your email';
+      }, 2500);
+    });
+
+    // ---- Smooth scroll for anchor links ----
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        
+        e.preventDefault();
+        const target = document.querySelector(targetId);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          
+          // Close mobile nav if open
+          if (window.innerWidth <= 640) {
+            navLinks.style.display = 'none';
+          }
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
